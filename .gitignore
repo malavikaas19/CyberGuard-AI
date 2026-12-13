@@ -27,7 +27,7 @@ node_modules/
 frontend/dist/
 frontend/.vite/
 
-# IDE and editor
+# IDE
 .vscode/
 .idea/
 
