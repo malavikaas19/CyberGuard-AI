@@ -1331,3 +1331,97 @@ select:focus {
     grid-column: auto;
   }
 }
+
+/* =========================================
+   LOGIN AND REGISTER PAGES
+========================================= */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    background:
+        radial-gradient(circle at top left, #1e3a5f55, transparent 40%),
+        #0b1120;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 430px;
+    padding: 38px;
+    background: #142139;
+    border: 1px solid #263852;
+    border-radius: 18px;
+    box-shadow: 0 20px 60px #00000050;
+}
+
+.auth-card h1 {
+    color: #f1f5f9;
+    font-size: 29px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.auth-card > p {
+    color: #94a3b8;
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.auth-card label {
+    display: block;
+    color: #cbd5e1;
+    font-size: 13px;
+    margin: 17px 0 8px;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 13px 14px;
+    background: #0d192b;
+    border: 1px solid #263852;
+    border-radius: 9px;
+    color: white;
+    font-size: 13px;
+}
+
+.auth-card input:focus {
+    border-color: #3b82f6;
+    outline: none;
+    box-shadow: 0 0 0 3px #2563eb25;
+}
+
+.auth-card button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.auth-card button:hover {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+.auth-card .auth-error {
+    padding: 12px;
+    margin-bottom: 15px;
+    background: #7f1d1d40;
+    border: 1px solid #ef4444;
+    border-radius: 8px;
+    color: #fca5a5;
+    font-size: 12px;
+}
+
+.auth-card a {
+    color: #38bdf8;
+    font-weight: 600;
+}
