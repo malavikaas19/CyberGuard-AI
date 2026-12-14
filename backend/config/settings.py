@@ -10,7 +10,7 @@ SECRET_KEY = os.environ.get(
     "django-insecure-local-development-key-only"
 )
 
-DEBUG = os.environ.get("DEBUG", "True") == "True"
+DEBUG = os.environ.get("DEBUG", "False") == "True"
 
 ALLOWED_HOSTS = os.environ.get(
     "ALLOWED_HOSTS",
